@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пример правильного именования классов</title>
+    <style>
+        /* ❌ Плохой пример - не делайте так */
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            background: #f0f0f0;
+        }
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* ✅ Хороший пример - используйте уникальные имена */
+        .content-wrapper {
+            width: 80%;
+            margin: 0 auto;
+            background: #f0f0f0;
+        }
+        .flex-line {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Общие стили для демонстрации */
+        .box {
+            padding: 20px;
+            background: #9ab973;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- ❌ Плохой пример -->
+    <h3>Плохой пример (не делайте так):</h3>
+    <div class="container">
+        <div class="row">
+            <div class="box">Элемент 1</div>
+            <div class="box">Элемент 2</div>
+        </div>
+    </div>
+
+    <!-- ✅ Хороший пример -->
+    <h3>Хороший пример:</h3>
+    <div class="content-wrapper">
+        <div class="flex-line">
+            <div class="box">Элемент 1</div>
+            <div class="box">Элемент 2</div>
+        </div>
+    </div>
+</body>
+</html>

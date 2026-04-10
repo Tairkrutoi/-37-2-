@@ -1,0 +1,146 @@
+.col-xl-12{
+    height: 900px;
+    background-color: rgb(255, 255, 255)
+}
+
+.col-12{
+    height: 60px;
+    background-color: rgb(255, 255, 255);
+}
+
+.col-md-12{
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+    display: flex;
+    gap: 60px;
+}
+
+.col-sm-12{
+    height: 350px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.col-lg-12{
+    height: 30px;
+    background-color: white;
+}
+
+.col-2{
+    height: 10px;
+    background-color: white;
+    margin-top: 5px;
+}
+
+.col-6{
+    height: 200px;
+    background-color: white;
+}
+
+.col-5{
+    height: 400px;
+    background-color: white;
+    border-style: dashed;
+}
+
+.col-1{
+    height: 120px;
+    background-color: white;
+    width: 2048px;
+}
+
+.col-xxl-12{
+    height: 160px;
+    background-color: white;
+}
+
+.col-8{
+    height: 37px;
+    background-color: white;
+    margin-top: 10px;
+}
+
+.col-lg-8{
+    height: 37px;
+    background-color: white;
+    margin-top: 10px;
+}
+
+.col-md-8{
+    height: 30px;
+    background-color: white;
+    margin-top: 10px;
+}
+
+.g-col-12{
+    height: 70px;
+    background-color: white;
+}
+
+.g-col{
+    height: 120px;
+    background-color: white;
+    margin-top: 10px;
+    display: flex;
+    gap: 90px;
+    display: flex;
+    gap: 200px;
+}
+
+.g-col-11{
+    height: 120px;
+    background-color: white;
+    width: 2048px;
+    margin-top: 10px;
+    
+    
+}
+.brbrpatapim{
+    margin-top: 20px;
+}
+
+.g-col-1{
+    height: 30px;
+    background-color: white;
+}
+
+.g-col-2{
+    height: 30px;
+    background-color: white;
+    margin-top: 10px;
+}
+
+.col-xxl-1{
+    height: 120px;
+    background-color: white;
+}
+
+.col-md-1{
+    height: 120px;
+    background-color: white;
+}
+
+.col-lg-1{
+    height: 120px;
+    background-color: white;
+}
+
+.col-sm-1{
+    height: 120px;
+    background-color: white;
+    
+}
+
+.col-xl-1{
+     height: 120px;
+    background-color: white;
+
+}
+
+.nh{
+    height: 160px;
+    width: 414px;
+}
+
